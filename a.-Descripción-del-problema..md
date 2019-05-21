@@ -1,7 +1,7 @@
 ***
 MyInvencibleLibrary consiste en un sistema **cliente/servidor** que permite el **almacenamiento de galerías de imágenes** con posibilidad de **reponerse a fallos**. El sistema cuenta con los siguientes elementos:
 
-### RAID Library:
+## RAID Library:
 Se debe implementar una biblioteca que funcione como controlador de **RAID 5**. Esta biblioteca debe implementar al menos las funciones:
 ```
 1. Read (capacidad de lectura).
