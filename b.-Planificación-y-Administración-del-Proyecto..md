@@ -11,7 +11,7 @@ https://www.youtube.com/watch?v=fbH005SzEMc
 | 3 | Yo como usuario quiero que el sistema tenga la capacidad de reponerse a fallos. |
 | 4 | Yo como usuario quiero que el sistema cuente con ServerLibrary, RAID Library, Metadata DB y MyIDE. |
 | 5 | Yo como usuario quiero que cada galería creada esté conformada por un conjunto de imágenes. |
-| 6 | Yo como como usuario quiero que el sistema pueda estar conformado por un conjunto de galerías. |
+| 6 | Yo como como usuario quiero que el sistema pueda estar conformado por un conjunto de álbumes. |
 | 7 | Yo como usuario quiero que se implemente una biblioteca que funcione como controlador de RAID 5 dentro del RAID Library, que sea capaz de leer, escribir y buscar datos. |
 | 8 | Yo como usuario quiero que estas funciones se comporten como las funciones tradicionales de manejo de archivos. |
 | 9 | Yo como usuario quiero que el controlador del RAID Library gestione los discos virtuales. |
