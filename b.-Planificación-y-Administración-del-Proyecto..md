@@ -1,4 +1,3 @@
-https://www.youtube.com/watch?v=fbH005SzEMc
 
 ***
 
@@ -30,3 +29,18 @@ https://www.youtube.com/watch?v=fbH005SzEMc
 | 22 | Yo como usuario quiero que se puedan agregar galerías o imágenes desde MyIDE (no por medio de scripts). |
 | 23 | Yo como usuario quiero que se puedan mostrar las imágenes desde MyIDE, aun cuando se pierda alguno de los discos virtuales que almacenan esta imagen. |
 ***
+
+## Descomposición de cada historia de usuario en tareas:
+
+### Historia de usuario 1:
+```
+a. Se crea un servidor que maneje los distintos componentes del sistema (MetadataDB, RAID 5, algoritmos de compresión y funcionalidades de rollback y commit).
+b. Se crea un cliente que pueda realizar solicitudes al servidor, para almacenar, solicitar, o consultar imágenes desde el servidor.
+```
+
+### Historia de usuario 2:
+```
+a. Se cifran las imágenes en cadenas de bytes para poder enviarlos desde el cliente hasta el servidor vía JSON.
+b. Se envía la información correspondiente a la metadata desde el cliente hasta el servidor vía JSON.
+c. Se almacena la imagen recibida por el servidor en el RAID 5, y la metadata en la MetadataDB).
+```
