@@ -1,3 +1,5 @@
+***
+
 ## loadImage(String ruta)
 
 Este algoritmo lo que hace es tomar una imagen de la ruta especificada y partirla en tres partes del mismo tamaño (en pixeles) 
@@ -28,3 +30,10 @@ Para esto utiliza el xor de java (^) entre cada uno de los bytes de las 3 imáge
 ## recuperarImg(int name, int id)
 
 Este algoritmo lo que recibe es el nombre de la imagen y el número de pieza a restaurar asociado a esa imagen. Básicamente lo que hace es leer el archivo .txt con la información de paridad de la imagen por el nombre, luego dependiendo la pieza realiza el xor con las otras dos piezas y con la información de paridad. Es decir, si busco restaurar la pieza 1, debo realizar el xor entre la pieza 2, la pieza 3 y la información de paridad, generando la pieza que buscamos 
+
+***
+## BaseDeMetadata()
+
+Constructor de la clase BaseDeMetadata. Este algoritmo se encarga de crear dos archivos .JSON, el primero para almacenar la información de la metadata de las imágenes (llamado BaseDeMetadata.json), y el segundo para hacer posible la funcionalidad del rollback y commit (llamado RecuperaciónPorCommit.json).
+
+Su funcionamiento consiste en eliminar
