@@ -36,4 +36,18 @@ Este algoritmo lo que recibe es el nombre de la imagen y el número de pieza a r
 
 Constructor de la clase BaseDeMetadata. Este algoritmo se encarga de crear dos archivos .JSON, el primero para almacenar la información de la metadata de las imágenes (llamado BaseDeMetadata.json), y el segundo para hacer posible la funcionalidad del rollback y commit (llamado RecuperaciónPorCommit.json).
 
-Su funcionamiento consiste en eliminar
+Su funcionamiento consiste en eliminar las bases de datos previas a la iteración actual, para limpiar los datos anteriores. Luego, crea dos bases de datos nuevas para almacenar la información de la metadata.
+
+***
+## rollback()
+
+Algoritmo encargado de recuperar el estado anterior en la MetadataDB. Lee cada una de las líneas de la base de datos RecuperaciónPorCommit.json, y dependiendo de un ID que indica si se debe eliminar, recuperar o reestablecer las modificaciones de la metadata de las imágenes.
+
+***
+## CompresionHuffman()
+
+Algoritmo encargado de comprimir las palabras con el método de Huffman. Primero, se cuenta la frecuencia de aparición de cada carácter dentro de la cadena a comprimir. Este dato se almacena junto con el carácter correspondiente en una estructura de datos denominada ElementosCompresion.
+
+Luego, el algoritmo se encarga de crear un árbol binario que contiene todos los caracteres, iniciando desde el más utilizado hasta el menos utilizado. Se van generando los pisos superiores que tienen un estado "nulo", donde los hijos izquierdos tienen una ruta de 0, y los derechos una ruta de 1. El árbol se va completando hasta llegar a su raíz.
+
+Finalmente, para cada palabra se genera un espacio en un array, que contiene la información requerida para descifrarla.
