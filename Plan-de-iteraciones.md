@@ -1,0 +1,2 @@
+![](https://github.com/OscarAraya18/MyInvincibleLibraryTEAMCE/blob/baseDeDatosNoSQL/PLAN%20DE%20ITERACION1.png)
+![](https://github.com/OscarAraya18/MyInvincibleLibraryTEAMCE/blob/baseDeDatosNoSQL/PLAN%20DE%20ITERACION2.png)
