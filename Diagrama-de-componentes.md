@@ -1,0 +1,1 @@
+![Diagrama](https://github.com/OscarAraya18/MyInvincibleLibraryTEAMCE/blob/baseDeDatosNoSQL/Diagrama%20de%20componentes.png)
